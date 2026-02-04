@@ -1,0 +1,8 @@
+{
+  "name": "Neura Lab",
+  "description": "An interactive educational hub for kids to learn coding with Luchik the Robot and document their engineering journey in a digital diary.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
